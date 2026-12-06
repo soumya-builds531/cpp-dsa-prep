@@ -12,8 +12,8 @@
 
 // Constraints:
 // 1 ≤ T ≤ 10
-// 1 ≤ N, M ≤ 105
-// 0 ≤ Ai ≤ 1012
+// 1 ≤ N, M ≤ 10^5
+// 0 ≤ Ai ≤ 10^12
 #include<iostream>
 #include<set>
 #include<unordered_set>
