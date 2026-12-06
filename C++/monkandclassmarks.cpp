@@ -15,3 +15,29 @@
 // 1 <= N <= 105
 // 1 <= | Length of the name | <= 100
 // 1 <= Marks <= 100
+#include <iostream>
+#include <map>
+#include <set>
+#include <string>
+using namespace std;
+
+int main() {
+    map<int, multiset<string>> m;
+    int n;
+    cin >> n;
+    for (int i = 0; i < n; i++) {
+        string s;
+        int x;
+        cin >> s >> x;
+        m[x].insert(s);
+    }
+
+    
+    for (auto it = m.rbegin(); it != m.rend(); ++it) {
+        int marks = it->first;
+        for (auto &name : it->second) {
+            cout << name << " " << marks << "\n";
+        }
+    }
+    return 0;
+}
